@@ -1,7 +1,7 @@
-# MAE Reproduction (arXiv:2111.06377v3)
+# MAE Reproduction Workflow (arXiv:2111.06377v3)
 
-This folder provides a paper-aligned workflow to reproduce ImageNet-1K results from:
-"Masked Autoencoders Are Scalable Vision Learners".
+This folder provides the experiment workflow used in our MAE project to reproduce
+ImageNet-1K results from "Masked Autoencoders Are Scalable Vision Learners".
 
 ## What is included
 
@@ -34,7 +34,7 @@ Example:
 pip install -r repro/requirements.txt
 ```
 
-Optional: download official ViT-Base checkpoints for sanity checks:
+Optional: download ViT-Base checkpoints for sanity checks:
 
 ```bash
 bash repro/scripts/download_official_ckpts.sh
@@ -73,12 +73,12 @@ IMAGENET_DIR=/path/to/imagenet FINETUNED_CKPT=checkpoints/mae_finetuned_vit_base
 
 ## Reference numbers
 
-Reference values reported by official MAE PT/GPU docs for ViT-Base:
+Reference values reported in the MAE project setup for ViT-Base:
 
 - Fine-tuning (ImageNet-1K): around 83.5-83.7 top-1.
 - Linear probing: around 67.8 top-1.
 
 ## Notes
 
-- The original repository was validated with `timm==0.3.2`. This workspace includes a compatibility warning instead of hard-failing on newer timm versions.
+- The reference implementation was validated with `timm==0.3.2`. This workspace includes a compatibility warning instead of hard-failing on newer timm versions.
 - Exact matching can vary with software stack, CUDA/cuDNN, seeds, and hardware.
